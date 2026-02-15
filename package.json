@@ -1,0 +1,12 @@
+{
+  "name": "rosca-demo",
+  "private": true,
+  "description": "ROSCA frontend + API — one command to run",
+  "type": "module",
+  "scripts": {
+    "dev": "node run-all.js",
+    "install:all": "cd server && npm install && cd ../frontend && npm install",
+    "dev:api": "cd server && npm run start",
+    "dev:web": "cd frontend && npm run dev"
+  }
+}
